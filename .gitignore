@@ -1,0 +1,24 @@
+# Xcode
+DerivedData/
+build/
+dist/
+*.zip
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# App data (local dev)
+*.db
+*.profraw
+
+# Startup log (runtime)
+startup.log
